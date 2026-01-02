@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Colorful Typing Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1> Typing Test</h1>
+
+    <div class="stats">
+        <div> Time: <span id="time">60</span>s</div>
+        <div>WPM: <span id="wpm">0</span></div>
+    </div>
+
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search words to practice..."
+        >
+    
+
+    <div id="wordList"></div>
+
+    <textarea 
+        id="typingArea" 
+        placeholder="Start typing here..."
+        disabled
+    ></textarea>
+
+    <button id="startBtn">Start Test</button>
+    <button id="endBtn" class="end" disabled>End Test</button>
+    <div id="result" class="result hidden"></div>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
